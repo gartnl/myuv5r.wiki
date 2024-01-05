@@ -1,5 +1,7 @@
 For a complete wiki on how to use the firmware head over to egzumers excellent wiki.
 
+https://github.com/egzumer/uv-k5-firmware-custom/wiki
+
 In the mean time you can download some usefull datasheets here:
 
 [BK1080.pdf](https://github.com/gartnl/myuv5r/files/13840505/BK1080.pdf)
